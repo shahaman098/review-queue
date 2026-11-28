@@ -1,0 +1,114 @@
+[
+  {
+    "id": "or-01",
+    "group": "one_request",
+    "note": "Bay 2 handover complete. Please check the bus stop signage at Stand C is still upright.",
+    "expectedTitle": "Please check the bus stop signage at Stand C is still upright",
+    "expectedMinutes": null,
+    "expectedPriority": null
+  },
+  {
+    "id": "or-02",
+    "group": "one_request",
+    "note": "Public notices: please check the laminated opening-hours sheet on the foyer board is the current month.",
+    "expectedTitle": "please check the laminated opening-hours sheet on the foyer board is the current month",
+    "expectedMinutes": null,
+    "expectedPriority": null
+  },
+  {
+    "id": "or-03",
+    "group": "one_request",
+    "note": "Accessible entry — please verify the push-pad unlocks the inner door on a single press.",
+    "expectedTitle": "please verify the push-pad unlocks the inner door on a single press",
+    "expectedMinutes": null,
+    "expectedPriority": null
+  },
+  {
+    "id": "or-04",
+    "group": "one_request",
+    "note": "Please check that the community centre side gate is bolted and the courtyard light is on.",
+    "expectedTitle": "Please check that the community centre side gate is bolted and the courtyard light is on",
+    "expectedMinutes": null,
+    "expectedPriority": null
+  },
+  {
+    "id": "or-05",
+    "group": "one_request",
+    "note": "Shift ends 17:30 and the hall booking starts at 19:00. Please check the sports club hire-rate board still shows £12 per hour (was £10 last season).",
+    "expectedTitle": "Please check the sports club hire-rate board still shows £12 per hour (was £10 last season)",
+    "expectedMinutes": null,
+    "expectedPriority": null
+  },
+  {
+    "id": "or-07",
+    "group": "one_request",
+    "note": "Please confirm the temporary diversion arrows on Corridor B still point toward Reception. Allow 15 minutes.",
+    "expectedTitle": "Please confirm the temporary diversion arrows on Corridor B still point toward Reception",
+    "expectedMinutes": 15,
+    "expectedPriority": null
+  },
+  {
+    "id": "nr-01",
+    "group": "no_request",
+    "note": "Cancelled: no need to check the bus shelter poster case tonight; the contractor already sealed it.",
+    "expectedTitle": null,
+    "expectedMinutes": null,
+    "expectedPriority": null
+  },
+  {
+    "id": "nr-02",
+    "group": "no_request",
+    "note": "Factual handover only: community centre keys are in drawer B and the heating is on frost mode.",
+    "expectedTitle": null,
+    "expectedMinutes": null,
+    "expectedPriority": null
+  },
+  {
+    "id": "nr-03",
+    "group": "no_request",
+    "note": "Was going to verify the sports club noticeboard, but that check is cancelled — admin finished it at lunch.",
+    "expectedTitle": null,
+    "expectedMinutes": null,
+    "expectedPriority": null
+  },
+  {
+    "id": "nr-04",
+    "group": "no_request",
+    "note": "Public notice boards were restocked this morning. Shift cover until 16:00. Nothing further required.",
+    "expectedTitle": null,
+    "expectedMinutes": null,
+    "expectedPriority": null
+  },
+  {
+    "id": "mr-01",
+    "group": "multiple_requests",
+    "note": "Signage: please check the Route 7 board at Stand A is upright. Permits: please check the visitor kiosk still prints temporary slips.",
+    "expectedTitle": null,
+    "expectedMinutes": null,
+    "expectedPriority": null
+  },
+  {
+    "id": "mr-02",
+    "group": "multiple_requests",
+    "note": "First, please check the accessible entry push-pad responds on the first press. Second, please check the fire exit sign above Door 2 is lit.",
+    "expectedTitle": null,
+    "expectedMinutes": null,
+    "expectedPriority": null
+  },
+  {
+    "id": "mr-03",
+    "group": "multiple_requests",
+    "note": "Please check the sports club wet-floor cone count in the kit room. Also please check the council forms shelf has the blue recycling-request pads.",
+    "expectedTitle": null,
+    "expectedMinutes": null,
+    "expectedPriority": null
+  },
+  {
+    "id": "mr-04",
+    "group": "multiple_requests",
+    "note": "Bus signage — please verify the LED bay number at Bay 4 matches the printed strip. Notices — please verify the lost-property poster is still dated this month.",
+    "expectedTitle": null,
+    "expectedMinutes": null,
+    "expectedPriority": null
+  }
+]

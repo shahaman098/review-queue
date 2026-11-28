@@ -1,0 +1,36 @@
+{
+  "observed_at": "2026-11-27T13:19:26.160385+00:00",
+  "target": "http://127.0.0.1:50093/",
+  "source_archive_sha256": "65429fc129f63b6a59be53a414fb0ab2a611de5740ec7829b037d80df42e12bf",
+  "archive_inputs_verified": 11,
+  "planner_tests_passed": 11,
+  "model": "nemotron-3-nano:4b",
+  "model_digest": "d94b6dfae26d340fd16599d8cd5301945bb42b6bd7a7c70f2078559562f60cbe",
+  "suites": {
+    "development": {
+      "matched": 6,
+      "cases": 6,
+      "response_status_counts": {
+        "200": 5,
+        "422": 1
+      }
+    },
+    "holdout": {
+      "matched": 14,
+      "cases": 14,
+      "response_status_counts": {
+        "200": 6,
+        "422": 8
+      }
+    }
+  },
+  "outage": {
+    "http_status": 503,
+    "browser_warning": "The local model is unavailable. You can still add the task manually.",
+    "tasks_remaining": 6,
+    "selected_remaining": 3,
+    "priority_points_remaining": 25,
+    "manual_add_observation": "The button remained visible. The browser click timed out twice and did not add a row in this run.",
+    "screenshot": "model-outage-browser.png"
+  }
+}

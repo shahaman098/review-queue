@@ -1,0 +1,50 @@
+{
+  "budgetMinutes": 18,
+  "strategy": "exact",
+  "plannedMinutes": 17,
+  "plannedPriority": 25,
+  "tasks": [
+    {
+      "title": "Riverside Library",
+      "details": "Confirm the step-free entrance directions.",
+      "minutes": 8,
+      "priority": 10,
+      "planned": false
+    },
+    {
+      "title": "Maplewood Community Centre",
+      "details": "Verify a temporary change of room.",
+      "minutes": 7,
+      "priority": 11,
+      "planned": true
+    },
+    {
+      "title": "Eastside Resource Hub",
+      "details": "Check the updated duty phone number.",
+      "minutes": 5,
+      "priority": 8,
+      "planned": true
+    },
+    {
+      "title": "Lakeview Arts Collective",
+      "details": "Confirm Saturday opening hours.",
+      "minutes": 5,
+      "priority": 6,
+      "planned": true
+    },
+    {
+      "title": "Greenfield Sports Hall",
+      "details": "Verify the east gate directions.",
+      "minutes": 6,
+      "priority": 6,
+      "planned": false
+    },
+    {
+      "title": "Riverside Food Pantry",
+      "details": "Check the bike rack photo caption.",
+      "minutes": 3,
+      "priority": 2,
+      "planned": false
+    }
+  ]
+}

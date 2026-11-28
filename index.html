@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Plan staff reviews for a community service directory within a fixed time budget.">
+  <title>Review Queue</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-icon" aria-hidden="true">✓</div>
+    <span class="brand">Review Queue</span>
+    <span class="workspace-label">Local workspace</span>
+  </header>
+  <main>
+    <h1>Plan your review window</h1>
+    <p class="intro">Prioritise staff reviews for a community service directory within your time budget.</p>
+    <div class="toolbar" aria-label="Planning controls">
+      <label for="budget">Time budget<span class="unit">minutes</span></label>
+      <input id="budget" class="budget-input" type="number" min="0" max="120" step="1" value="18">
+      <label for="strategy">Planning strategy</label>
+      <select id="strategy">
+        <option value="exact">Exact plan</option>
+        <option value="fifo">In order</option>
+        <option value="ratio">Points per minute</option>
+      </select>
+      <div class="actions">
+        <button type="button" id="example">Load example</button>
+        <button type="button" id="open">Open saved plan</button>
+        <input id="saved-file" type="file" accept=".json,application/json" aria-label="Saved plan file" hidden>
+        <button type="button" id="export" class="primary">Export plan</button>
+      </div>
+    </div>
+    <p id="file-status" class="file-status" role="status" hidden></p>
+    <p id="error" class="error" role="alert" hidden></p>
+    <div class="layout">
+      <section class="task-panel" aria-labelledby="task-heading">
+        <div class="section-head">
+          <h2 id="task-heading">Review tasks</h2>
+          <button type="button" id="add" class="outline">+ Add task</button>
+        </div>
+        <table>
+          <thead><tr><th scope="col">Task</th><th scope="col">Minutes</th><th scope="col">Priority</th><th scope="col">Status</th><th scope="col"><span class="sr-only">Action</span></th></tr></thead>
+          <tbody id="tasks"></tbody>
+        </table>
+        <p class="empty" id="empty" hidden>Add a task or load the synthetic example to begin.</p>
+        <details id="note-intake" class="note-intake" hidden>
+          <summary>Draft a task from a note</summary>
+          <label for="staff-note">Staff note</label>
+          <textarea id="staff-note" maxlength="2000" rows="3" placeholder="Confirm the Saturday opening notice. Allow 8 minutes for review. Priority 9."></textarea>
+          <button type="button" id="draft-note" class="outline">Draft with local AI</button>
+          <p id="draft-status" class="draft-status" role="status"></p>
+          <form id="review-draft" hidden>
+            <label for="draft-title">Review task</label>
+            <input id="draft-title" type="text" required>
+            <div class="draft-values">
+              <div><label for="draft-minutes">Minutes</label><input id="draft-minutes" type="number" min="1" max="120" step="1" required></div>
+              <div><label for="draft-priority">Priority</label><input id="draft-priority" type="number" min="0" max="100" step="1" required></div>
+            </div>
+            <p id="draft-evidence" class="draft-status"></p>
+            <button type="submit" class="outline">Add reviewed task</button>
+          </form>
+        </details>
+      </section>
+      <aside class="plan-panel" aria-labelledby="plan-heading">
+        <h2 id="plan-heading">Your plan</h2>
+        <output id="used" class="used"></output>
+        <progress id="budget-meter" aria-label="Planned minutes"></progress>
+        <p id="recorded" class="recorded" aria-live="polite" hidden></p>
+        <p id="summary" class="summary" aria-live="polite"></p>
+        <ol id="selected" class="selected"></ol>
+        <p id="decision" class="decision"></p>
+        <section class="comparison" aria-labelledby="comparison-heading">
+          <h3 id="comparison-heading">Compare strategies</h3>
+          <div id="comparison"></div>
+        </section>
+        <details class="record-review">
+          <summary>Record a completed review</summary>
+          <form id="record-review">
+            <label for="review-task">Review task</label>
+            <select id="review-task" required></select>
+            <label for="actual-minutes">Actual minutes</label>
+            <input id="actual-minutes" type="number" min="1" step="1" placeholder="e.g. 10" required>
+            <button type="submit" id="record-time" class="outline">Record completion</button>
+          </form>
+          <p id="record-status" class="draft-status" role="status"></p>
+        </details>
+      </aside>
+    </div>
+    <p class="note">Priority points and durations are staff estimates. The planner schedules work for review. Staff remain responsible for checking each notice.</p>
+  </main>
+</body>
+</html>
